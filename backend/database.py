@@ -1,6 +1,6 @@
 from pymongo import MongoClient
 
-client = MongoClient("mongodb://localhost:27017/")
+client = MongoClient("mongodb+srv://ourtalksDB:<db_password>@cluster0.osothtt.mongodb.net/")
 
 db = client["resume_analyzer"]
 
