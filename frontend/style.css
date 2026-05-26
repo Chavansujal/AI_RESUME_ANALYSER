@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: 'Poppins', sans-serif;
+
+    background: #050816;
+
+    color: white;
+
+    overflow-x: hidden;
+
+    min-height: 100vh;
+}
+
+.background-animation {
+
+    position: fixed;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+        radial-gradient(circle at top left, #7f5af0 0%, transparent 30%),
+        radial-gradient(circle at bottom right, #2cb67d 0%, transparent 30%);
+
+    filter: blur(120px);
+
+    opacity: 0.4;
+
+    z-index: -1;
+
+    animation: pulse 8s infinite alternate;
+}
+
+@keyframes pulse {
+
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.2);
+    }
+}
+
+.dashboard {
+
+    display: flex;
+
+    min-height: 100vh;
+
+    padding: 40px;
+
+    gap: 40px;
+}
+
+.left-panel {
+
+    width: 30%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+}
+
+.right-panel {
+
+    width: 70%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+}
+
+.logo-box,
+.feature-card,
+.upload-card,
+.result-card {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.4);
+
+    animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.logo-box h1 {
+
+    font-size: 40px;
+
+    margin-bottom: 10px;
+
+    background: linear-gradient(to right, #7f5af0, #2cb67d);
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+.logo-box p {
+
+    color: #b0b3c7;
+}
+
+.feature-card h2,
+.upload-card h2,
+.result-card h2 {
+
+    margin-bottom: 20px;
+
+    font-size: 26px;
+}
+
+.feature-card ul {
+
+    list-style: none;
+}
+
+.feature-card li {
+
+    margin-bottom: 15px;
+
+    padding: 15px;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border-radius: 12px;
+
+    transition: 0.3s;
+}
+
+.feature-card li:hover {
+
+    transform: translateX(10px);
+
+    background: rgba(127, 90, 240, 0.3);
+}
+
+.input-group {
+
+    margin-bottom: 25px;
+}
+
+label {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-weight: 500;
+}
+
+input,
+textarea {
+
+    width: 100%;
+
+    padding: 16px;
+
+    border: none;
+
+    outline: none;
+
+    border-radius: 15px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    color: white;
+
+    font-size: 15px;
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+textarea {
+
+    min-height: 180px;
+
+    resize: none;
+}
+
+button {
+
+    width: 100%;
+
+    padding: 18px;
+
+    border: none;
+
+    border-radius: 15px;
+
+    background: linear-gradient(135deg, #7f5af0, #2cb67d);
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.4s;
+
+    box-shadow: 0 0 20px rgba(127, 90, 240, 0.4);
+}
+
+button:hover {
+
+    transform: translateY(-3px) scale(1.02);
+
+    box-shadow: 0 0 35px rgba(127, 90, 240, 0.7);
+}
+
+.result-card {
+
+    min-height: 250px;
+}
+
+.result-card h3 {
+
+    margin-top: 20px;
+
+    color: #7f5af0;
+}
+
+.result-card p,
+.result-card li {
+
+    color: #d1d5db;
+
+    margin-top: 10px;
+}
+
+.error-message {
+    color: #ff7f7f;
+    background: rgba(255, 127, 127, 0.12);
+    padding: 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 127, 127, 0.3);
+    margin-top: 20px;
+}
+
+@media(max-width: 1000px) {
+
+    .dashboard {
+
+        flex-direction: column;
+    }
+
+    .left-panel,
+    .right-panel {
+
+        width: 100%;
+    }
+}
+

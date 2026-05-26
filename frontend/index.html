@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Resume Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="background-animation"></div>
+
+    <div class="dashboard">
+
+        <div class="left-panel">
+
+            <div class="logo-box">
+                <h1>AI Resume Analyzer</h1>
+                <p>
+                    Smart ATS & Job Match Intelligence
+                </p>
+            </div>
+
+            <div class="feature-card">
+                <h2>Features</h2>
+
+                <ul>
+                    <li>ATS Score Prediction</li>
+                    <li>Missing Skills Detection</li>
+                    <li>Interview Probability</li>
+                    <li>Resume Optimization</li>
+                    <li>AI-Powered Analysis</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="right-panel">
+
+            <div class="upload-card">
+
+                <h2>Analyze Your Resume</h2>
+
+                <div class="input-group">
+
+                    <label>Upload Resume PDF</label>
+
+                    <input type="file" id="resume">
+
+                </div>
+
+                <div class="input-group">
+
+                    <label>Paste Job Description</label>
+
+                    <textarea id="jobDescription"
+                        placeholder="Paste complete job description here..."></textarea>
+
+                </div>
+
+                <button type="button" onclick="analyzeResume()">
+                    Analyze Resume
+                </button>
+
+            </div>
+
+            <div id="result" class="result-card">
+
+                <h2>Analysis Result</h2>
+
+                <p>Your AI results will appear here...</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
